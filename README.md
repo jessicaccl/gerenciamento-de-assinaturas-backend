@@ -201,7 +201,7 @@ Os consumidores tentam reconectar automaticamente enquanto o broker não está d
 
 ## Testes
 
-São testes de integração (requisições HTTP reais contra a API) e testes unitários de regras de negócio. São 103 testes, que cobrem CRUD de planos, validação de entrada de planos, paginação, clientes (validação de CPF/CNPJ, máscara, situação, MRR por cliente), ciclo de vida da assinatura, regras de cobrança (descontos por ciclo, períodos, vencimento no fim do mês), geração e pagamento de cobranças, MRR, projeção de recebimentos, aging e provisão para inadimplência, regras de lembrete, envio de lembretes, exportação CSV e regras de segurança (401/403, limite de tentativas, cabeçalhos, token de outro emissor, senha fraca e ausência de dados sensíveis nas respostas).
+São testes de integração (requisições HTTP reais contra a API) e testes unitários de regras de negócio. São 106 testes, que cobrem CRUD de planos, validação de entrada de planos, paginação, clientes (validação de CPF/CNPJ, máscara, situação, MRR por cliente), ciclo de vida da assinatura, regras de cobrança (descontos por ciclo, períodos, vencimento no fim do mês), geração e pagamento de cobranças, MRR, projeção de recebimentos, aging e provisão para inadimplência, regras de lembrete, envio de lembretes, exportação CSV e regras de segurança (401/403, limite de tentativas, cabeçalhos, token de outro emissor, senha fraca e ausência de dados sensíveis nas respostas).
 
 Com o `docker compose` rodando:
 
